@@ -1,0 +1,23 @@
+{
+  "experiment_name": "thesis_full_experiment_500",
+  "sample_size": 500,
+  "batch_size": 10,
+  "save_interval": 50,
+  "models": {
+    "bart-large-cnn": {
+      "enabled": true,
+      "model_name": "facebook/bart-large-cnn",
+      "type": "specialized"
+    },
+    "pegasus-cnn": {
+      "enabled": true,
+      "model_name": "google/pegasus-cnn_dailymail", 
+      "type": "specialized"
+    },
+    "flan-t5-large": {
+      "enabled": true,
+      "model_name": "google/flan-t5-large",
+      "type": "general"
+    }
+  }
+}

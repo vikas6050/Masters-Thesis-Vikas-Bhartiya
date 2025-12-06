@@ -1,0 +1,80 @@
+{
+  "setup_date": "2025-09-15T13:04:18.965316",
+  "system_info": {
+    "python_version": "3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:45:41) [GCC 13.3.0]",
+    "platform": "Linux-5.10.240-238.959.amzn2.x86_64-x86_64-with-glibc2.26",
+    "architecture": "x86_64",
+    "cpu_cores": 4,
+    "total_ram_gb": 15.32,
+    "available_ram_gb": 13.38,
+    "disk_space_gb": 134.99
+  },
+  "ml_environment": {
+    "pytorch_version": "2.6.0+cu124",
+    "transformers_version": "4.56.1",
+    "cuda_available": false,
+    "device": "cpu",
+    "gpu_count": 0
+  },
+  "package_installation": [
+    {
+      "package": "datasets",
+      "status": "success"
+    },
+    {
+      "package": "evaluate",
+      "status": "success"
+    },
+    {
+      "package": "rouge-score",
+      "status": "success"
+    },
+    {
+      "package": "bert-score",
+      "status": "success"
+    },
+    {
+      "package": "sentencepiece",
+      "status": "success"
+    },
+    {
+      "package": "seaborn",
+      "status": "success"
+    },
+    {
+      "package": "matplotlib",
+      "status": "success"
+    },
+    {
+      "package": "numpy",
+      "status": "success"
+    },
+    {
+      "package": "pandas",
+      "status": "success"
+    },
+    {
+      "package": "scipy",
+      "status": "success"
+    }
+  ],
+  "package_verification": {
+    "datasets": "working",
+    "evaluate": "working",
+    "rouge_score": "working",
+    "bert_score": "working",
+    "sentencepiece": "working",
+    "transformers_models": "working",
+    "rouge_metrics": "working",
+    "bertscore_metrics": "working"
+  },
+  "directory_structure": [
+    "data",
+    "results",
+    "results/model_configs",
+    "results/experiment_results",
+    "results/analysis_outputs",
+    "figures",
+    "logs"
+  ]
+}

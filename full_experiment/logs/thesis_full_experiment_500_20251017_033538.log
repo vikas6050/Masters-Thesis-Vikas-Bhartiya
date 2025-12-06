@@ -1,0 +1,85 @@
+2025-10-17 03:35:38,580 - INFO - Experiment started: thesis_full_experiment_500_20251017_033538
+2025-10-17 03:35:38,582 - INFO - Device: cpu
+2025-10-17 03:35:38,583 - INFO - Available memory: 12.6 GB
+2025-10-17 03:35:38,583 - INFO - Total memory: 15.2 GB
+2025-10-17 03:35:38,584 - INFO - Setting up evaluation metrics...
+2025-10-17 03:35:38,586 - INFO - Using default tokenizer.
+2025-10-17 03:36:08,943 - INFO - Loading dataset from: ../data/cnn_dailymail_sample.csv
+2025-10-17 03:36:09,143 - INFO - Data preparation complete - 500 samples ready
+2025-10-17 03:36:50,459 - INFO - Model configuration complete - 3 models ready
+2025-10-17 03:36:50,461 - INFO - Estimated experiment duration: 8.8 hours
+2025-10-17 03:37:31,034 - INFO - Experiment functions initialized
+2025-10-17 03:43:02,364 - INFO - Fixed experiment functions initialized
+2025-10-17 03:53:18,644 - INFO - Starting experiment for bart-large-cnn
+2025-10-17 03:53:19,644 - INFO - bart-large-cnn loaded in 1.0s
+2025-10-17 04:05:02,938 - INFO - bart-large-cnn progress: 50/500 samples
+2025-10-17 04:05:02,940 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_50.json
+2025-10-17 04:16:33,921 - INFO - bart-large-cnn progress: 100/500 samples
+2025-10-17 04:16:33,924 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_100.json
+2025-10-17 04:27:36,134 - INFO - bart-large-cnn progress: 150/500 samples
+2025-10-17 04:27:36,137 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_150.json
+2025-10-17 04:38:36,688 - INFO - bart-large-cnn progress: 200/500 samples
+2025-10-17 04:38:36,691 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_200.json
+2025-10-17 04:49:08,318 - INFO - bart-large-cnn progress: 250/500 samples
+2025-10-17 04:49:08,322 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_250.json
+2025-10-17 05:00:01,730 - INFO - bart-large-cnn progress: 300/500 samples
+2025-10-17 05:00:01,734 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_300.json
+2025-10-17 05:11:18,038 - INFO - bart-large-cnn progress: 350/500 samples
+2025-10-17 05:11:18,041 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_350.json
+2025-10-17 05:22:53,396 - INFO - bart-large-cnn progress: 400/500 samples
+2025-10-17 05:22:53,400 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_400.json
+2025-10-17 05:32:35,266 - INFO - bart-large-cnn progress: 450/500 samples
+2025-10-17 05:32:35,270 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_450.json
+2025-10-17 05:43:05,471 - INFO - bart-large-cnn progress: 500/500 samples
+2025-10-17 05:43:05,476 - INFO - Checkpoint saved: checkpoints/bart-large-cnn_checkpoint_500.json
+2025-10-17 05:46:09,870 - INFO - bart-large-cnn experiment completed successfully
+2025-10-17 05:46:09,875 - INFO - Model bart-large-cnn completed - results saved
+2025-10-17 05:46:40,095 - INFO - Starting experiment for pegasus-cnn
+2025-10-17 05:46:51,550 - INFO - pegasus-cnn loaded in 11.5s
+2025-10-17 06:02:36,894 - INFO - pegasus-cnn progress: 50/500 samples
+2025-10-17 06:02:36,896 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_50.json
+2025-10-17 06:18:54,524 - INFO - pegasus-cnn progress: 100/500 samples
+2025-10-17 06:18:54,526 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_100.json
+2025-10-17 06:34:28,641 - INFO - pegasus-cnn progress: 150/500 samples
+2025-10-17 06:34:28,644 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_150.json
+2025-10-17 06:49:25,283 - INFO - pegasus-cnn progress: 200/500 samples
+2025-10-17 06:49:25,285 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_200.json
+2025-10-17 07:04:25,838 - INFO - pegasus-cnn progress: 250/500 samples
+2025-10-17 07:04:25,840 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_250.json
+2025-10-17 07:19:32,479 - INFO - pegasus-cnn progress: 300/500 samples
+2025-10-17 07:19:32,482 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_300.json
+2025-10-17 07:34:57,760 - INFO - pegasus-cnn progress: 350/500 samples
+2025-10-17 07:34:57,763 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_350.json
+2025-10-17 07:50:42,607 - INFO - pegasus-cnn progress: 400/500 samples
+2025-10-17 07:50:42,611 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_400.json
+2025-10-17 08:04:45,244 - INFO - pegasus-cnn progress: 450/500 samples
+2025-10-17 08:04:45,248 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_450.json
+2025-10-17 08:19:45,325 - INFO - pegasus-cnn progress: 500/500 samples
+2025-10-17 08:19:45,329 - INFO - Checkpoint saved: checkpoints/pegasus-cnn_checkpoint_500.json
+2025-10-17 08:22:59,130 - INFO - pegasus-cnn experiment completed successfully
+2025-10-17 08:22:59,134 - INFO - Model pegasus-cnn completed - results saved
+2025-10-17 08:23:29,369 - INFO - Starting experiment for flan-t5-large
+2025-10-17 08:23:30,282 - INFO - flan-t5-large loaded in 0.9s
+2025-10-17 08:46:12,927 - INFO - flan-t5-large progress: 50/500 samples
+2025-10-17 08:46:12,929 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_50.json
+2025-10-17 09:10:01,256 - INFO - flan-t5-large progress: 100/500 samples
+2025-10-17 09:10:01,258 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_100.json
+2025-10-17 09:29:13,261 - INFO - flan-t5-large progress: 150/500 samples
+2025-10-17 09:29:13,264 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_150.json
+2025-10-17 09:48:56,857 - INFO - flan-t5-large progress: 200/500 samples
+2025-10-17 09:48:56,860 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_200.json
+2025-10-17 10:10:11,951 - INFO - flan-t5-large progress: 250/500 samples
+2025-10-17 10:10:11,954 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_250.json
+2025-10-17 10:29:45,755 - INFO - flan-t5-large progress: 300/500 samples
+2025-10-17 10:29:45,758 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_300.json
+2025-10-17 10:50:50,479 - INFO - flan-t5-large progress: 350/500 samples
+2025-10-17 10:50:50,483 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_350.json
+2025-10-17 11:11:48,019 - INFO - flan-t5-large progress: 400/500 samples
+2025-10-17 11:11:48,023 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_400.json
+2025-10-17 11:31:31,955 - INFO - flan-t5-large progress: 450/500 samples
+2025-10-17 11:31:31,959 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_450.json
+2025-10-17 11:50:29,937 - INFO - flan-t5-large progress: 500/500 samples
+2025-10-17 11:50:29,942 - INFO - Checkpoint saved: checkpoints/flan-t5-large_checkpoint_500.json
+2025-10-17 11:53:17,897 - INFO - flan-t5-large experiment completed successfully
+2025-10-17 11:53:17,901 - INFO - Model flan-t5-large completed - results saved
+2025-10-17 11:53:18,090 - INFO - Full-scale experiment completed successfully

@@ -1,0 +1,44 @@
+{
+  "test_date": "2025-09-16T06:15:37.465172",
+  "device": "cpu",
+  "total_memory_gb": 15.160545349121094,
+  "models_tested": 4,
+  "successful_models": 3,
+  "results": [
+    {
+      "model_key": "bart-large-cnn",
+      "success": true,
+      "load_time": 0.3502075672149658,
+      "total_params": 406290432,
+      "memory_used_gb": 0.0399017333984375,
+      "generation_time": 6.164314031600952,
+      "summary_preview": "President Barack Obama invited the Super Bowl champion New England Patriots to the White House on Thursday. The president opened his speech on the South Lawn by remarking 'that whole (deflategate) sto",
+      "summary_words": 69
+    },
+    {
+      "model_key": "pegasus-cnn",
+      "success": true,
+      "load_time": 27.08827304840088,
+      "total_params": 570797056,
+      "memory_used_gb": 2.7260398864746094,
+      "generation_time": 6.3023951053619385,
+      "summary_preview": "President Barack Obama hosted the Super Bowl champion New England Patriots at the White House on Thursday .<n>Obama joked that he was worried that 11 out of 12 footballs used in the AFC Championship g",
+      "summary_words": 39
+    },
+    {
+      "model_key": "flan-t5-large",
+      "success": true,
+      "load_time": 60.85311508178711,
+      "total_params": 783150080,
+      "memory_used_gb": -0.13322067260742188,
+      "generation_time": 22.152187824249268,
+      "summary_preview": "President Barack Obama invited the Super Bowl champion New England Patriots to the White House on Thursday - but couldn't help but get one last deflategate joke in. The president opened his speech on ",
+      "summary_words": 70
+    },
+    {
+      "model_key": "phi-2",
+      "success": false,
+      "error": "Asking to pad but the tokenizer does not have a padding token. Please select a token to use as `pad_token` `(tokenizer.pad_token = tokenizer.eos_token e.g.)` or add a new pad token via `tokenizer.add_special_tokens({'pad_token': '[PAD]'})`."
+    }
+  ]
+}

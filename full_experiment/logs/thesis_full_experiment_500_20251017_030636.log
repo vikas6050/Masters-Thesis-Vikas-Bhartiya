@@ -1,0 +1,16 @@
+2025-10-17 03:06:37,057 - INFO - Experiment started: thesis_full_experiment_500_20251017_030636
+2025-10-17 03:06:37,059 - INFO - Device: cpu
+2025-10-17 03:06:37,060 - INFO - Available memory: 13.0 GB
+2025-10-17 03:06:37,061 - INFO - Total memory: 15.2 GB
+2025-10-17 03:06:37,061 - INFO - Loading evaluation metrics...
+2025-10-17 03:07:49,343 - INFO - Loading dataset from: ../data/cnn_dailymail_sample.csv
+2025-10-17 03:07:49,514 - INFO - Data preparation complete - 500 samples ready
+2025-10-17 03:08:38,172 - INFO - Model configuration complete - 2 models ready
+2025-10-17 03:08:38,173 - INFO - Estimated experiment duration: 5.6 hours
+2025-10-17 03:09:28,727 - INFO - Experiment functions initialized
+2025-10-17 03:11:38,015 - INFO - Starting experiment for bart-large-cnn
+2025-10-17 03:11:45,129 - INFO - bart-large-cnn loaded in 7.1s
+2025-10-17 03:19:27,724 - INFO - Model configuration complete - 3 models ready
+2025-10-17 03:19:27,725 - INFO - Estimated experiment duration: 8.3 hours
+2025-10-17 03:23:59,342 - INFO - Model configuration complete - 3 models ready
+2025-10-17 03:23:59,344 - INFO - Estimated experiment duration: 8.8 hours
